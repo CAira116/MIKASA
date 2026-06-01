@@ -192,7 +192,7 @@ BAIDU_SECRET_KEY=你的百度SECRET_KEY
 ### 4. 启动
 
 ```bash
-git clone https://github.com/CAira116/web-speech-ai.git
+git clone https://github.com/CAira116/MIKASA.git
 cd web-speech-ai
 npm install
 npm start
@@ -212,7 +212,7 @@ Chrome 打开 `http://localhost:5000`，点麦克风说话。
 
 完整的代码和配置说明在 GitHub 仓库：
 
-👉 [github.com/CAira116/web-speech-ai](https://github.com/CAira116/web-speech-ai)
+👉 [github.com/CAira116/MIKASA](https://github.com/CAira116/MIKASA)
 
 ---
 
