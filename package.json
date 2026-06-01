@@ -1,19 +1,18 @@
 {
   "name": "web-speech-ai",
-  "version": "1.0.0",
-  "description": "Simple AI Chat Bot Demo with Web Speech API",
+  "version": "2.0.0",
+  "description": "Voice AI Chat Bot with Web Speech API + LLM",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "node --watch index.js"
   },
-  "author": "Tomomi Imura",
+  "author": "Tomomi Imura (original), upgraded 2026",
   "license": "MIT",
   "dependencies": {
-    "apiai": "^4.0.2",
-    "dotenv": "^4.0.0",
-    "ejs": "^2.5.6",
-    "express": "^4.15.2",
-    "socketio": "^1.0.0"
+    "dotenv": "^16.4.7",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
   }
 }
